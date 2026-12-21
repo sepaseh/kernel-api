@@ -62,16 +62,16 @@
     }
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "3.1172.0",
-    "@better-auth/drizzle-adapter": "1.7.26",
-    "@hono/node-server": "2.1.9",
+    "@aws-sdk/client-s3": "3.1193.0",
+    "@better-auth/drizzle-adapter": "1.7.30",
+    "@hono/node-server": "2.1.13",
     "@libsql/client": "0.18.0",
-    "better-auth": "1.7.26",
+    "better-auth": "1.7.30",
     "drizzle-orm": "0.45.4",
     "hono": "4.13.19",
-    "i18next": "27.2.2",
+    "i18next": "27.2.13",
     "pino": "10.4.0",
-    "sanitize-html": "2.18.2",
-    "sharp": "0.35.5"
+    "sanitize-html": "2.19.0",
+    "sharp": "0.35.6"
   }
 }
